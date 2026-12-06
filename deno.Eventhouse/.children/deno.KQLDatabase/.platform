@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "KQLDatabase",
+    "displayName": "deno"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "15d7f9b8-b7c2-ba9f-4682-ebad778092ce"
+  }
+}
