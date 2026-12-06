@@ -6,7 +6,6 @@ from fabric_cicd import (
     unpublish_all_orphan_items,
 )
 
-ITEM_TYPES = ["Lakehouse", "Notebook", "DataPipeline"]
 
 def main() -> None:
     p = argparse.ArgumentParser()
@@ -20,7 +19,6 @@ def main() -> None:
         workspace_name=args.workspace_name,
         environment=args.environment,
         repository_directory=args.repository_directory,
-        item_type_in_scope=ITEM_TYPES,
         parameter_file_path=args.parameter_file,
         token_credential=DefaultAzureCredential(),
     )
@@ -28,6 +26,7 @@ def main() -> None:
     publish_all_items(target)
     unpublish_all_orphan_items(target)
     print(f"Deployment to '{args.workspace_name}' complete.")
+
 
 if __name__ == "__main__":
     main()
