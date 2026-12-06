@@ -1,0 +1,14 @@
+find_replace:
+  - find_value: "1a4279c3-f541-4bb6-a28b-9bf1824546ea"
+    replace_value:
+      test: "$items.Lakehouse.demolakehouse.$id"
+    item_type: "Notebook"
+    item_name: "demoNotebook"
+    file_path: "/demoNotebook.Notebook/notebook-content.py"
+
+  - find_value: "3389c309-af62-4342-9e0f-1c14b2401433"
+    replace_value:
+      test: "$workspace.$id"
+    item_type: "Notebook"
+    item_name: "demoNotebook"
+    file_path: "/demoNotebook.Notebook/notebook-content.py"

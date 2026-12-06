@@ -1,0 +1,31 @@
+name: Deploy Fabric to Test
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install fabric-cicd
+        run: pip install fabric-cicd azure-identity
+
+      - name: Deploy to gh-lab-test
+        env:
+          AZURE_TENANT_ID: ${{ secrets.AZURE_TENANT_ID }}
+          AZURE_CLIENT_ID: ${{ secrets.AZURE_CLIENT_ID }}
+          AZURE_CLIENT_SECRET: ${{ secrets.AZURE_CLIENT_SECRET }}
+        run: |
+          python deploy.py \
+            --workspace_name gh-lab-test \
+            --environment test \
+            --repository_directory . \
+            --parameter_file ./parameter.yml
