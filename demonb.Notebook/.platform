@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "demonb"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d7583f05-fbed-982c-4778-cd5b4a7c2242"
+  }
+}
