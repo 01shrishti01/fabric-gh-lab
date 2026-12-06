@@ -35,7 +35,7 @@ spark.range(5).show()
 
 # Welcome to your new notebook
 # Type here in the cell editor to add code!
-
+print("Auto-deploy works!")
 
 # METADATA ********************
 
