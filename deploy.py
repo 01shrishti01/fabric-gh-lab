@@ -6,7 +6,7 @@ from fabric_cicd import (
     unpublish_all_orphan_items,
 )
 
-ITEM_TYPES = ["Lakehouse", "Notebook"]
+ITEM_TYPES = ["Lakehouse", "Notebook", "DataPipeline"]
 
 def main() -> None:
     p = argparse.ArgumentParser()
